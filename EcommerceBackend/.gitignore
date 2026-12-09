@@ -1,0 +1,20 @@
+
+# Build files
+bin/
+obj/
+.vs/
+
+# Visual Studio / IDE
+*.user
+*.suo
+
+# Sensitive configuration
+appsettings.Development.json
+
+# Environment variables
+.env
+.env.*
+
+# Python files (if any)
+__pycache__/
+*.pyc
